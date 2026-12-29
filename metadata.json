@@ -1,0 +1,6 @@
+{
+  "name": "Tikvah Ark Productions",
+  "description": "Official Revision 3 website for Tikvah Ark Productions — Mumbai-based film and content production company with fixed portfolio video playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
